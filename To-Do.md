@@ -1,5 +1,6 @@
 ### High
 * Implement a GUI
+* Switch to CMAKE from Waf
 
 ### Medium
 * Implement DB class for permanent storage. Options include:
