@@ -17,6 +17,7 @@
 
 ### Completed
 * ~~Convert GNU Exterior Ballistics Computer computation engine from C to Vala~~
+* ~~Convert comments to Valadoc comments~~
 * ~~Write class for Miller Twist Rule~~
 * ~~Write class for the Greenhill Formula~~
 * ~~Create basic database layout~~
