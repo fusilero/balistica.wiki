@@ -12,8 +12,11 @@
 * Implement tests, preferably using valadate
  * Instructions - http://gitorious.org/valadate/pages/Home
  * Code - http://git.yorba.org/cgit.cgi/valadate/tree/ 
+* Finish manpage
+* Finish help documentation
 
 ### Completed
 * ~~Convert GNU Exterior Ballistics Computer computation engine from C to Vala~~
 * ~~Write class for Miller Twist Rule~~
 * ~~Write class for the Greenhill Formula~~
+* ~~Create basic database layout~~
