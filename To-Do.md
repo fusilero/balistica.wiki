@@ -1,6 +1,5 @@
 ### High
 * Implement a GUI
-* Switch to CMAKE from Waf
 
 ### Medium
 * Implement DB class for permanent storage. Options include:
@@ -21,3 +20,4 @@
 * ~~Write class for Miller Twist Rule~~
 * ~~Write class for the Greenhill Formula~~
 * ~~Create basic database layout~~
+* ~~Switch to CMAKE from Waf~~
