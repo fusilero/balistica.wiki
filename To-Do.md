@@ -12,7 +12,7 @@
  * Instructions - http://gitorious.org/valadate/pages/Home
  * Code - http://git.yorba.org/cgit.cgi/valadate/tree/ 
 * Finish manpage
-* Finish help documentation
+* Finish help documentation (written in [Mallard](http://projectmallard.org/about/))
 
 ### Completed
 * ~~Convert GNU Exterior Ballistics Computer computation engine from C to Vala~~
