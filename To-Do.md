@@ -13,6 +13,7 @@
  * Code - http://git.yorba.org/cgit.cgi/valadate/tree/ 
 * Finish manpage
 * Finish help documentation (written in [Mallard](http://projectmallard.org/about/))
+* I need an icon. Every application needs an icon.
 
 ### Completed
 * ~~Convert GNU Exterior Ballistics Computer computation engine from C to Vala~~
